@@ -1,0 +1,14 @@
+numpy==2.4.3
+pandas==3.0.1
+pillow==12.1.1
+scikit-learn==1.8.0
+matplotlib==3.10.8
+seaborn==0.13.2
+tqdm==4.67.3
+
+torch==2.10.0
+torchvision==0.25.0
+timm==1.0.26
+
+albumentations==2.0.8
+opencv-python==4.13.0.92
